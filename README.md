@@ -118,21 +118,27 @@
     <div class="photo-grid">
     
         <div class="photo-card">
-            <img src="1234.jpg" alt="Ảnh 1"> <h3>bộ đồ glv vẫn là chất nhất</h3>
+            <img src="100.jpg" alt="Ảnh 1"> <h3>bắn mịa rồi💦</h3>
         </div>
         <div class="photo-card">
-            <img src="2345.jpg" alt="Ảnh 2"> <h3>xinh vậy trời</h3>
+            <img src="101.jpg" alt="Ảnh 2"> <h3>xinh vậy trời😍</h3>
         </div>
         <div class="photo-card">
-            <img src="3456.jpg" alt="Ảnh 3"> <h3>công chúa từ truyện cổ tích</h3>
+            <img src="66.jpg" alt="Ảnh 3"> <h3>công chúa từ truyện cổ tích</h3>
         </div>
         <div class="photo-card">
-            <img src="4567.jpg" alt="Ảnh 4"> <h3>cute thía nhỉ</h3>
+            <img src="77.jpg" alt="Ảnh 4"> <h3>ngầu ác😈</h3>
+             <div class="photo-card">
+            <img src="88.jpg" alt="Ảnh 3"> <h3>so beuatiful<💕/h3>
+        </div>
+        <div class="photo-card">
+            <img src="99.jpg" alt="Ảnh 4"> <h3>đka cute vãi🥰</h3>
+        </div>
         </div>
     </div>
 
     <div class="message">
-        <p>Chúc Đka một ngày 8/3 tràn đầy niềm vui, hạnh phúc, nhận được nhiều ơn Chúa và luôn rạng rỡ như những đóa hoa. Và chúc chị ngày càng xinh đẹp và thanhf công hơn trong năm nay nhaa(´▽`ʃ❤️ƪ)</p>
+        <p>Chúc Đka một ngày 8/3 tràn đầy niềm vui, hạnh phúc, nhận được nhiều ơn Chúa và luôn rạng rỡ như những đóa hoa. Và chúc chị ngày càng xinh đẹp và thành công hơn trong năm nay nhaa(´▽`ʃ❤️ƪ)</p>
     </div>
 
     <script>

@@ -128,12 +128,6 @@
         </div>
         <div class="photo-card">
             <img src="77.jpg" alt="Ảnh 4"> <h3>ngầu ác😈</h3>
-             <div class="photo-card">
-            <img src="88.jpg" alt="Ảnh 3"> <h3>so beuatiful<💕/h3>
-        </div>
-        <div class="photo-card">
-            <img src="99.jpg" alt="Ảnh 4"> <h3>đka cute vãi🥰</h3>
-        </div>
         </div>
     </div>
 
